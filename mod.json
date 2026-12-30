@@ -1,0 +1,11 @@
+{
+  "geode": "v4.2.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "turnagd.framegap-projections",
+  "name": "Frame Gap Projections",
+  "version": "v0.1.0",
+  "developer": "TurnaGD",
+  "description": "Experimental overlay renderer scaffold for frame-gap and collision projections."
+}
